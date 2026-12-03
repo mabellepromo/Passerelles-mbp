@@ -32,20 +32,32 @@ Les éléments de contexte sur l'association (section 2) proviennent du bureau. 
 
 **La réponse courte.** Non, pas à lui seul. Le programme a réellement aidé une partie des étudiants. Mais il repose sur des mentors que l'association peine à mobiliser, et ce sont eux qui en ont tiré le moins.
 
+**Pour lire ce résumé.** Quelques termes et chiffres reviennent dans tout le rapport :
+
+- **Binôme** : un mentor, membre de l'association, associé à un étudiant, le mentoré, pendant la cohorte 1 (la première édition du programme).
+- **Notes sur 5** : plusieurs questions du sondage se notaient de 1 (« pas du tout ») à 5 (avis le plus favorable). Une note de 4 ou 5 est un avis positif ; une note de 1 ou 2, un avis négatif.
+- **Note de recommandation** : chaque répondant a indiqué, de 0 à 10, s'il recommanderait le programme. Selon sa note, il est classé **promoteur** (9 ou 10 : il recommande vraiment), **passif** (7 ou 8 : satisfait, sans enthousiasme) ou **détracteur** (6 ou moins : réservé ou critique).
+- **NPS** (Net Promoter Score, « score net de recommandation ») : la part de promoteurs moins la part de détracteurs. Les passifs ne comptent ni pour ni contre. Le NPS va de -100 (tous détracteurs) à +100 (tous promoteurs).
+- **Comment lire le NPS** : au-dessus de 0, ceux qui recommandent vraiment le programme sont plus nombreux que les critiques ; en dessous de 0, c'est l'inverse ; autour de 0, les deux s'équilibrent. Exemple : sur 10 répondants, 6 promoteurs, 2 passifs et 2 détracteurs donnent 60 % - 20 % = NPS +40. Ce n'est pas une note sur 100 : +40 ne veut pas dire « 40 sur 100 ». L'indicateur est exigeant, car une note de 7 ou 8 ne compte pas : c'est pourquoi le rapport donne aussi la note moyenne sur 10.
+- **Relation active, démarrage limité, relation jamais établie** : classement de chaque binôme d'après les réponses au sondage. Le binôme a réellement échangé ; les échanges ont commencé mais sont restés rares ou se sont arrêtés ; le contact ne s'est jamais vraiment établi.
+- **Sondage nominatif** : chaque réponse portait le nom de son auteur. On répond alors souvent plus positivement que dans un sondage anonyme.
+- **Période de relances** : réponses arrivées après les rappels par email puis par WhatsApp, et non spontanément.
+- **Petits effectifs** : avec peu de répondants, une seule réponse fait varier les pourcentages et le NPS de plusieurs points. Les chiffres indiquent une tendance, pas une mesure précise.
+
 **Ce qui a fonctionné.** Sur {{binomes}} binômes, {{rel_active}} ont eu une relation active, avec des apports concrets : stages, orientation de carrière, aide au mémoire, confiance retrouvée. Les mentorés recommandent le programme : {{mentores_promoteurs}} promoteurs sur {{mentores_repondants}} (NPS {{nps_mentores}}, note moyenne {{mentores_reco_moy}} sur 10).
 
 **Ce qui n'a pas tenu.**
 
 - {{rel_difficulte}} binômes sur {{binomes}} ont connu un démarrage limité ({{rel_limitee}}) ou une relation jamais établie ({{rel_non_etablie}}), le plus souvent faute de disponibilité du mentor.
-- Les mentorés jugent l'atteinte de leurs objectifs faible : {{mentores_objectifs_haut}} sur {{mentores_repondants}} seulement donne 4 ou plus.
-- Les mentors sont partagés : {{mentors_objectifs_haut}} sur {{mentors_repondants}} donnent 4, {{mentors_objectifs_1}} donnent 1.
+- Les mentorés jugent l'atteinte de leurs objectifs faible : {{mentores_objectifs_haut}} sur {{mentores_repondants}} seulement donne 4 ou plus sur 5.
+- Les mentors sont partagés : {{mentors_objectifs_haut}} sur {{mentors_repondants}} donnent 4 sur 5, {{mentors_objectifs_1}} donnent 1 sur 5.
 - La lourdeur de la plateforme a gêné le suivi, mais elle n'explique pas les binômes en difficulté.
 
 **Le point décisif : les mentors.**
 
 - **Vivier épuisé :** {{binomes}} mentors pour {{cand_mentors}} candidatures, tous membres de l'association, contre {{cand_mentores}} candidatures d'étudiants.
 - **Recommandation mitigée :** chez les {{mentors_repondants}} mentors qui ont répondu, NPS {{nps_mentors}} ({{mentors_promoteurs}} promoteurs, {{mentors_detracteurs}} détracteurs).
-- **Peu de bénéfice :** {{mentors_benefice_bas}} sur {{mentors_repondants}} jugent l'expérience peu ou pas bénéfique pour eux, dont {{mentors_benefice_1}} « pas du tout ».
+- **Peu de bénéfice :** {{mentors_benefice_bas}} sur {{mentors_repondants}} jugent l'expérience peu ou pas bénéfique pour eux (1 ou 2 sur 5), dont {{mentors_benefice_1}} « pas du tout ».
 - **Silence :** {{mentors_non_repondants}} mentors sur {{mentors_invites}} n'ont pas répondu au sondage.
 
 **L'engouement restant est réel, mais surestimé.** {{mentors_interesses}} mentors sur {{mentors_interet_n}} et {{mentores_interesses}} mentorés sur {{mentores_interet_n}} se disent intéressés par une nouvelle expérience. Mais :
