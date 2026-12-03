@@ -158,7 +158,7 @@ export default function BureauReportPdf({ report, scope = 'full' }) {
         </Text>
         {/* Le résumé seul garde le lexique (annexe D), auquel il renvoie. */}
         {a.sections.filter((s) => !summaryOnly || s.key === 'resume' || s.key === 'lexique').map((s) => (
-          <View key={s.key} break={!summaryOnly && s.key === 'annexe_a'}>
+          <View key={s.key} break={s.key === 'lexique' || (!summaryOnly && s.key === 'annexe_a')}>
             {s.title ? <Text style={summaryOnly ? [styles.h1, { marginTop: 4 }] : styles.h1} minPresenceAhead={40}>{summaryOnly && s.key === 'resume' ? 'Résumé exécutif' : s.title}</Text> : null}
             <Body body={s.body} report={report} values={values} />
           </View>
