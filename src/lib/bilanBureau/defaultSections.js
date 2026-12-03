@@ -32,19 +32,7 @@ Les éléments de contexte sur l'association (section 2) proviennent du bureau. 
 
 **La réponse courte.** Non, pas à lui seul. Le programme a réellement aidé une partie des étudiants. Mais il repose sur des mentors que l'association peine à mobiliser, et ce sont eux qui en ont tiré le moins.
 
-**Pour lire ce résumé.** Quelques termes et chiffres reviennent dans tout le rapport :
-
-- **Binôme** : un mentor, membre de l'association, associé à un étudiant, le mentoré, pendant la cohorte 1 (la première édition du programme).
-- **Notes sur 5** : plusieurs questions du sondage se notaient de 1 (« pas du tout ») à 5 (avis le plus favorable). Une note de 4 ou 5 est un avis positif ; une note de 1 ou 2, un avis négatif.
-- **Note de recommandation** : chaque répondant a indiqué, de 0 à 10, s'il recommanderait le programme. Selon sa note, il est classé **promoteur** (9 ou 10 : il recommande vraiment), **passif** (7 ou 8 : satisfait, sans enthousiasme) ou **détracteur** (6 ou moins : réservé ou critique).
-- **NPS** (Net Promoter Score, « score net de recommandation ») : la part de promoteurs moins la part de détracteurs. Les passifs ne comptent ni pour ni contre. Le NPS va de -100 (tous détracteurs) à +100 (tous promoteurs).
-- **Comment lire le NPS** : au-dessus de 0, ceux qui recommandent vraiment le programme sont plus nombreux que les critiques ; en dessous de 0, c'est l'inverse ; autour de 0, les deux s'équilibrent. Exemple : sur 10 répondants, 6 promoteurs, 2 passifs et 2 détracteurs donnent 60 % - 20 % = NPS +40. Ce n'est pas une note sur 100 : +40 ne veut pas dire « 40 sur 100 ». L'indicateur est exigeant, car une note de 7 ou 8 ne compte pas : c'est pourquoi le rapport donne aussi la note moyenne sur 10.
-- **Relation active, démarrage limité, relation jamais établie** : classement de chaque binôme d'après les réponses au sondage. Le binôme a réellement échangé ; les échanges ont commencé mais sont restés rares ou se sont arrêtés ; le contact ne s'est jamais vraiment établi.
-- **Sondage nominatif** : chaque réponse portait le nom de son auteur. On répond alors souvent plus positivement que dans un sondage anonyme.
-- **Période de relances** : réponses arrivées après les rappels par email puis par WhatsApp, et non spontanément.
-- **Petits effectifs** : avec peu de répondants, une seule réponse fait varier les pourcentages et le NPS de plusieurs points. Les chiffres indiquent une tendance, pas une mesure précise.
-
-**Ce qui a fonctionné.** Sur {{binomes}} binômes, {{rel_active}} ont eu une relation active, avec des apports concrets : stages, orientation de carrière, aide au mémoire, confiance retrouvée. Les mentorés recommandent le programme : {{mentores_promoteurs}} promoteurs sur {{mentores_repondants}} (NPS {{nps_mentores}}, note moyenne {{mentores_reco_moy}} sur 10).
+**Ce qui a fonctionné.** Sur {{binomes}} binômes, {{rel_active}} ont eu une relation active, avec des apports concrets : stages, orientation de carrière, aide au mémoire, confiance retrouvée. Les mentorés recommandent le programme : {{mentores_promoteurs}} promoteurs sur {{mentores_repondants}} (NPS {{nps_mentores}}, note moyenne {{mentores_reco_moy}} sur 10 ; ces indicateurs sont expliqués en annexe D).
 
 **Ce qui n'a pas tenu.**
 
@@ -86,7 +74,7 @@ Les résultats négatifs sont probablement fiables ; les résultats positifs son
 - une durée de conservation fixée pour les données, puis la suppression de ce qui n'est plus utile, en priorité les {{mentores_non_retenus}} candidatures non retenues ;
 - la transmission éventuelle du savoir-faire à un autre acteur (faculté, association, barreau).
 
-> Effectifs réduits : {{mentors_repondants}} mentors et {{mentores_repondants}} mentorés répondants. Les chiffres sont des tendances, pas des mesures précises.`,
+> Effectifs réduits : {{mentors_repondants}} mentors et {{mentores_repondants}} mentorés répondants. Les chiffres sont des tendances, pas des mesures précises. Les termes techniques (NPS, promoteurs, détracteurs, notes sur 5, classement des binômes) sont expliqués en annexe D.`,
   },
   {
     key: 'contexte',
@@ -273,6 +261,21 @@ Ce dispositif améliore la documentation du parcours ; il ne résout pas le manq
     body: `Profil de la cohorte, questions notées et apports du mentorat. Ces figures portent sur les mêmes données que le rapport ; elles n'y sont pas commentées.
 
 {{bloc:figures_annexe}}`,
+  },
+  {
+    key: 'lexique',
+    title: 'Annexe D. Lexique : comment lire les chiffres',
+    body: `Ces définitions valent pour tout le rapport, y compris le résumé exécutif.
+
+- **Binôme** : un mentor, membre de l'association, associé à un étudiant, le mentoré, pendant la cohorte 1 (la première édition du programme).
+- **Notes sur 5** : plusieurs questions du sondage se notaient de 1 (« pas du tout ») à 5 (avis le plus favorable). Une note de 4 ou 5 est un avis positif ; une note de 1 ou 2, un avis négatif.
+- **Note de recommandation** : chaque répondant a indiqué, de 0 à 10, s'il recommanderait le programme. Selon sa note, il est classé **promoteur** (9 ou 10 : il recommande vraiment), **passif** (7 ou 8 : satisfait, sans enthousiasme) ou **détracteur** (6 ou moins : réservé ou critique).
+- **NPS** (Net Promoter Score, « score net de recommandation ») : la part de promoteurs moins la part de détracteurs. Les passifs ne comptent ni pour ni contre. Le NPS va de -100 (tous détracteurs) à +100 (tous promoteurs).
+- **Comment lire le NPS** : au-dessus de 0, ceux qui recommandent vraiment le programme sont plus nombreux que les critiques ; en dessous de 0, c'est l'inverse ; autour de 0, les deux s'équilibrent. Exemple : sur 10 répondants, 6 promoteurs, 2 passifs et 2 détracteurs donnent 60 % - 20 % = NPS +40. Ce n'est pas une note sur 100 : +40 ne veut pas dire « 40 sur 100 ». L'indicateur est exigeant, car une note de 7 ou 8 ne compte pas : c'est pourquoi le rapport donne aussi la note moyenne sur 10.
+- **Relation active, démarrage limité, relation jamais établie** : classement de chaque binôme d'après les réponses au sondage. Le binôme a réellement échangé ; les échanges ont commencé mais sont restés rares ou se sont arrêtés ; le contact ne s'est jamais vraiment établi.
+- **Sondage nominatif** : chaque réponse portait le nom de son auteur. On répond alors souvent plus positivement que dans un sondage anonyme.
+- **Période de relances** : réponses arrivées après les rappels par email puis par WhatsApp, et non spontanément.
+- **Petits effectifs** : avec peu de répondants, une seule réponse fait varier les pourcentages et le NPS de plusieurs points. Les chiffres indiquent une tendance, pas une mesure précise.`,
   },
 ];
 

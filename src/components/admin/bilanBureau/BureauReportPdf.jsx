@@ -134,8 +134,8 @@ function Body({ body, report, values }) {
   });
 }
 
-// scope : 'full' (rapport complet) ou 'summary' (résumé exécutif seul, sur une
-// page : sans l'avertissement, la confidentialité restant indiquée dans
+// scope : 'full' (rapport complet) ou 'summary' (résumé exécutif suivi de son
+// lexique, annexe D : sans l'avertissement, la confidentialité restant indiquée dans
 // l'en-tête et le pied de page ; texte un peu plus petit).
 export default function BureauReportPdf({ report, scope = 'full' }) {
   const summaryOnly = scope === 'summary';
@@ -156,9 +156,10 @@ export default function BureauReportPdf({ report, scope = 'full' }) {
         <Text style={styles.meta}>
           {summaryOnly ? 'Résumé exécutif · ' : ''}{formatDateFr(report.generated_at)} · Document interne{isDraft ? ' · brouillon' : ` · validé le ${formatDateFr(report.validated_at)}`}
         </Text>
-        {a.sections.filter((s) => !summaryOnly || s.key === 'resume').map((s) => (
+        {/* Le résumé seul garde le lexique (annexe D), auquel il renvoie. */}
+        {a.sections.filter((s) => !summaryOnly || s.key === 'resume' || s.key === 'lexique').map((s) => (
           <View key={s.key} break={!summaryOnly && s.key === 'annexe_a'}>
-            {s.title ? <Text style={summaryOnly ? [styles.h1, { marginTop: 4 }] : styles.h1} minPresenceAhead={40}>{summaryOnly ? 'Résumé exécutif' : s.title}</Text> : null}
+            {s.title ? <Text style={summaryOnly ? [styles.h1, { marginTop: 4 }] : styles.h1} minPresenceAhead={40}>{summaryOnly && s.key === 'resume' ? 'Résumé exécutif' : s.title}</Text> : null}
             <Body body={s.body} report={report} values={values} />
           </View>
         ))}
